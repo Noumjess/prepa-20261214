@@ -106,9 +106,9 @@ Livrable : fichier `requetes.sql` contenant les requêtes numérotées comme dan
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | Saisie d'une période de panne pour une moto | | À faire | |
-| [ ] | 1. Motos disponibles à une date donnée (non en panne à cette date) | | À faire | |
-| [ ] | 2. Taux de pannes par mois et par moto, en pourcentage (base : 25 jours de travail par mois) | | À faire | |
+| [x] | Saisie d'une période de panne pour une moto | Jessica| fait | |
+| [x] | 1. Motos disponibles à une date donnée (non en panne à cette date) | Jessica| fait | |
+| [ ] | 2. Taux de pannes par mois et par moto, en pourcentage (base : 25 jours de travail par mois) | | a faire | |
 | [ ] | Cas testé : panne à cheval sur deux mois | | À faire | |
 | [ ] | Résultats vérifiés à la main sur un exemple | | À faire | |
 
